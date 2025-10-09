@@ -1,0 +1,29 @@
+Request mapping resolver
+
+Description: Create a REST controller that demonstrates advanced use of @RequestMapping.
+This includes using path variables (e.g., /users/{id}), request parameters (e.g., ?sort=desc),
+and request headers (e.g., X-Client-Version=1.2) to route a request to the correct handler method.
+
+Skills Tested: Spring MVC request mapping, path variables, request parameters, and header-based routing.
+
+Title: Advanced Spring MVC Request Mapping Resolver
+
+Objective:
+Create a Spring Boot REST controller that demonstrates advanced usage of the @RequestMapping annotation.
+Your controller should showcase how to route requests based on:
+
+Path Variables:
+Example: /users/{id} should map to a method that returns user details for the given id.
+Request Parameters:
+Example: /orders?sort=desc should map to a method that returns a list of orders sorted in descending order.
+Request Headers:
+Example: /status with header X-Client-Version: 1.2 should map to a method that returns a response only if the header is present and matches the required value.
+
+Requirements:
+Implement at least three handler methods, each demonstrating one of the above mapping techniques.
+Use appropriate annotations (@PathVariable, @RequestParam, @RequestHeader) in your method signatures.
+Return sample JSON responses for each endpoint.
+Add comments explaining the mapping logic for each method.
+(Optional) Add a method that combines two or more mapping techniques (e.g., path variable + header).
+Skills Tested:
+Spring MVC request mapping, path variables, request parameters, header-based routing, REST controller design.
